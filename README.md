@@ -51,4 +51,3 @@ A total of **20** defects were identified, logged, and tracked during the test e
 *   **Traceability:** Maintained full requirement coverage using an RTM to map scenarios back to the source functional requirements.
 
 ---
-*This repository serves as a professional portfolio demonstration of manual testing methodologies, QA processes, and defect life-cycle management.*
